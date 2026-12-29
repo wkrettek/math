@@ -1,0 +1,12 @@
+name = "gridfault"
+version = "1.0.0"
+defaultTargets = ["GridFault"]
+moreLeanArgs = ["-j1", "-s", "50000", "-DElab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "GridFault"
